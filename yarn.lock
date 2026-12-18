@@ -208,6 +208,111 @@
     "@types/events" "*"
     "@types/node" "*"
 
+"@typescript/typescript-aix-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-aix-ppc64/-/typescript-aix-ppc64-7.1.2.tgz#27a5144eef48a58497c3e04aee84222449a18271"
+  integrity sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==
+
+"@typescript/typescript-android-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-android-arm64/-/typescript-android-arm64-7.1.2.tgz#e4e8f406ea46a0ead3d289b51a5311a34d2745fc"
+  integrity sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==
+
+"@typescript/typescript-darwin-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.1.2.tgz#bbc2852a1a51500d42ceac77c0d16ed1bca1e5ce"
+  integrity sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==
+
+"@typescript/typescript-darwin-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-x64/-/typescript-darwin-x64-7.1.2.tgz#ff58c40e9b3cb827e8ba362881995ead3b622608"
+  integrity sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==
+
+"@typescript/typescript-freebsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-arm64/-/typescript-freebsd-arm64-7.1.2.tgz#a09be36f46741967542ee4cdd7ee242895a1854b"
+  integrity sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==
+
+"@typescript/typescript-freebsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-x64/-/typescript-freebsd-x64-7.1.2.tgz#d4958a32f652dee556f4f29d76d3ce53e9366ab8"
+  integrity sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==
+
+"@typescript/typescript-linux-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm64/-/typescript-linux-arm64-7.1.2.tgz#a5212d732671f253dbccbed4c0c65334bc91d934"
+  integrity sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==
+
+"@typescript/typescript-linux-arm@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm/-/typescript-linux-arm-7.1.2.tgz#335dac19663afed707437e0d278ac57ab100f3a0"
+  integrity sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==
+
+"@typescript/typescript-linux-loong64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-loong64/-/typescript-linux-loong64-7.1.2.tgz#dd0dcc00dac9359aa1d15dcf5a926b285befa08d"
+  integrity sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==
+
+"@typescript/typescript-linux-mips64el@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-mips64el/-/typescript-linux-mips64el-7.1.2.tgz#f7f38caf6cbe435372753d9735e5540ae677d185"
+  integrity sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==
+
+"@typescript/typescript-linux-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-ppc64/-/typescript-linux-ppc64-7.1.2.tgz#be9904541c0fa24ce4f9ed360ad88d4248659880"
+  integrity sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==
+
+"@typescript/typescript-linux-riscv64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-riscv64/-/typescript-linux-riscv64-7.1.2.tgz#3a76706fedf0c40f5ea6ddb79402e948a878d717"
+  integrity sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==
+
+"@typescript/typescript-linux-s390x@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-s390x/-/typescript-linux-s390x-7.1.2.tgz#f4c53554545c1a4b27fe7e976b4f2d6ebcd0f365"
+  integrity sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==
+
+"@typescript/typescript-linux-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.1.2.tgz#952e82ed7731ba04f8ed0f4eb6bb05908ad1466e"
+  integrity sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==
+
+"@typescript/typescript-netbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-arm64/-/typescript-netbsd-arm64-7.1.2.tgz#ad0f160860fbce02bdb4cdd885f9b325d3a21978"
+  integrity sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==
+
+"@typescript/typescript-netbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-x64/-/typescript-netbsd-x64-7.1.2.tgz#a455acebdb0b19ac2a398f6350062710ce53325f"
+  integrity sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==
+
+"@typescript/typescript-openbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-arm64/-/typescript-openbsd-arm64-7.1.2.tgz#3eb25211d111db77fdb768507cad2e0b2f42a876"
+  integrity sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==
+
+"@typescript/typescript-openbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-x64/-/typescript-openbsd-x64-7.1.2.tgz#dc5b7d7872c2d937766afd27aab2d2c1afe83592"
+  integrity sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==
+
+"@typescript/typescript-sunos-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-sunos-x64/-/typescript-sunos-x64-7.1.2.tgz#d80fd9d825d049c1716e6b4a25536509abec5ce9"
+  integrity sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==
+
+"@typescript/typescript-win32-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-arm64/-/typescript-win32-arm64-7.1.2.tgz#ac9df1a3f939986842446aec03d627f878d92bdc"
+  integrity sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==
+
+"@typescript/typescript-win32-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.1.2.tgz#0d902a22b801755e3a78800816bbeb8276f1b4ec"
+  integrity sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==
+
 JSONStream@^1.0.4, JSONStream@^1.3.4:
   version "1.3.5"
   resolved "https://registry.yarnpkg.com/JSONStream/-/JSONStream-1.3.5.tgz#3208c1f08d3a4d99261ab64f92302bc15e111ca0"
@@ -1090,7 +1195,7 @@ debug@^4.0.0, debug@^4.1.0:
   dependencies:
     ms "^2.1.1"
 
-debuglog@*, debuglog@^1.0.1:
+debuglog@^1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/debuglog/-/debuglog-1.0.1.tgz#aa24ffb9ac3df9a2351837cfb2d279360cd78492"
   integrity sha1-qiT/uaw9+aI1GDfPstJ5NgzXhJI=
@@ -1921,7 +2026,7 @@ import-lazy@^2.1.0:
   resolved "https://registry.yarnpkg.com/import-lazy/-/import-lazy-2.1.0.tgz#05698e3d45c88e8d7e9d92cb0584e77f096f3e43"
   integrity sha1-BWmOPUXIjo1+nZLLBYTnfwlvPkM=
 
-imurmurhash@*, imurmurhash@^0.1.4:
+imurmurhash@^0.1.4:
   version "0.1.4"
   resolved "https://registry.yarnpkg.com/imurmurhash/-/imurmurhash-0.1.4.tgz#9218b9b2b928a238b13dc4fb6b6d576f231453ea"
   integrity sha1-khi5srkoojixPcT7a21XbyMUU+o=
@@ -2483,11 +2588,6 @@ lockfile@^1.0.4:
   dependencies:
     signal-exit "^3.0.2"
 
-lodash._baseindexof@*:
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/lodash._baseindexof/-/lodash._baseindexof-3.1.0.tgz#fe52b53a1c6761e42618d654e4a25789ed61822c"
-  integrity sha1-/lK1OhxnYeQmGNZU5KJXie1hgiw=
-
 lodash._baseuniq@~4.6.0:
   version "4.6.0"
   resolved "https://registry.yarnpkg.com/lodash._baseuniq/-/lodash._baseuniq-4.6.0.tgz#0ebb44e456814af7905c6212fa2c9b2d51b841e8"
@@ -2496,32 +2596,10 @@ lodash._baseuniq@~4.6.0:
     lodash._createset "~4.0.0"
     lodash._root "~3.0.0"
 
-lodash._bindcallback@*:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/lodash._bindcallback/-/lodash._bindcallback-3.0.1.tgz#e531c27644cf8b57a99e17ed95b35c748789392e"
-  integrity sha1-5THCdkTPi1epnhftlbNcdIeJOS4=
-
-lodash._cacheindexof@*:
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/lodash._cacheindexof/-/lodash._cacheindexof-3.0.2.tgz#3dc69ac82498d2ee5e3ce56091bafd2adc7bde92"
-  integrity sha1-PcaayCSY0u5ePOVgkbr9Ktx73pI=
-
-lodash._createcache@*:
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/lodash._createcache/-/lodash._createcache-3.1.2.tgz#56d6a064017625e79ebca6b8018e17440bdcf093"
-  integrity sha1-VtagZAF2JeeevKa4AY4XRAvc8JM=
-  dependencies:
-    lodash._getnative "^3.0.0"
-
 lodash._createset@~4.0.0:
   version "4.0.3"
   resolved "https://registry.yarnpkg.com/lodash._createset/-/lodash._createset-4.0.3.tgz#0f4659fbb09d75194fa9e2b88a6644d363c9fe26"
   integrity sha1-D0ZZ+7CddRlPqeK4imZE02PJ/iY=
-
-lodash._getnative@*, lodash._getnative@^3.0.0:
-  version "3.9.1"
-  resolved "https://registry.yarnpkg.com/lodash._getnative/-/lodash._getnative-3.9.1.tgz#570bc7dede46d61cdcde687d65d3eecbaa3aaff5"
-  integrity sha1-VwvH3t5G1hzc3mh9ZdPuy6o6r/U=
 
 lodash._root@~3.0.0:
   version "3.0.1"
@@ -2587,11 +2665,6 @@ lodash.once@^4.0.0:
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/lodash.once/-/lodash.once-4.1.1.tgz#0dd3971213c7c56df880977d504c88fb471a97ac"
   integrity sha1-DdOXEhPHxW34gJd9UEyI+0cal6w=
-
-lodash.restparam@*:
-  version "3.6.1"
-  resolved "https://registry.yarnpkg.com/lodash.restparam/-/lodash.restparam-3.6.1.tgz#936a4e309ef330a7645ed4145986c85ae5b20805"
-  integrity sha1-k2pOMJ7zMKdkXtQUWYbIWuWyCAU=
 
 lodash.set@^4.3.2:
   version "4.3.2"
@@ -3971,7 +4044,7 @@ readable-stream@~1.1.10:
     isarray "0.0.1"
     string_decoder "~0.10.x"
 
-readdir-scoped-modules@*, readdir-scoped-modules@^1.0.0:
+readdir-scoped-modules@^1.0.0:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/readdir-scoped-modules/-/readdir-scoped-modules-1.0.2.tgz#9fafa37d286be5d92cbaebdee030dc9b5f406747"
   integrity sha1-n6+jfShr5dksuuve4DDcm19AZ0c=
@@ -4784,10 +4857,32 @@ typedarray@^0.0.6:
   resolved "https://registry.yarnpkg.com/typedarray/-/typedarray-0.0.6.tgz#867ac74e3864187b1d3d47d996a78ec5c8830777"
   integrity sha1-hnrHTjhkGHsdPUfZlqeOxciDB3c=
 
-typescript@3.3.3:
-  version "3.3.3"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-3.3.3.tgz#f1657fc7daa27e1a8930758ace9ae8da31403221"
-  integrity sha512-Y21Xqe54TBVp+VDSNbuDYdGw0BpoR/Q6wo/+35M8PAU0vipahnyduJWirxxdxjsAkS7hue53x2zp8gz7F05u0A==
+typescript@7.1.2:
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-7.1.2.tgz#b78526b9895c0c21b4853a4c2ac5330f970b5867"
+  integrity sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==
+  optionalDependencies:
+    "@typescript/typescript-aix-ppc64" "7.1.2"
+    "@typescript/typescript-android-arm64" "7.1.2"
+    "@typescript/typescript-darwin-arm64" "7.1.2"
+    "@typescript/typescript-darwin-x64" "7.1.2"
+    "@typescript/typescript-freebsd-arm64" "7.1.2"
+    "@typescript/typescript-freebsd-x64" "7.1.2"
+    "@typescript/typescript-linux-arm" "7.1.2"
+    "@typescript/typescript-linux-arm64" "7.1.2"
+    "@typescript/typescript-linux-loong64" "7.1.2"
+    "@typescript/typescript-linux-mips64el" "7.1.2"
+    "@typescript/typescript-linux-ppc64" "7.1.2"
+    "@typescript/typescript-linux-riscv64" "7.1.2"
+    "@typescript/typescript-linux-s390x" "7.1.2"
+    "@typescript/typescript-linux-x64" "7.1.2"
+    "@typescript/typescript-netbsd-arm64" "7.1.2"
+    "@typescript/typescript-netbsd-x64" "7.1.2"
+    "@typescript/typescript-openbsd-arm64" "7.1.2"
+    "@typescript/typescript-openbsd-x64" "7.1.2"
+    "@typescript/typescript-sunos-x64" "7.1.2"
+    "@typescript/typescript-win32-arm64" "7.1.2"
+    "@typescript/typescript-win32-x64" "7.1.2"
 
 uglify-js@^3.1.4:
   version "3.5.11"
